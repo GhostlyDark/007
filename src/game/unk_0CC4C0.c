@@ -469,7 +469,7 @@ Gfx *texWriteTileFromDefinition(Gfx *gdl, struct tex *tex, s32 offset, s32 shift
 
 Gfx* texWriteTextureCmd(Gfx* arg0, Gfx* arg1, struct tex* tex, s32 arg3)
 {
-    s32 lod = tex->maxlod ? tex->maxlod - 1 : 0;
+    s32 lod = 0;
 
     if (arg3)
     {
